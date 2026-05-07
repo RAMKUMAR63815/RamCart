@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeoCart</title>
+    <link rel="stylesheet" href="final.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <h1>🛒 RamCart</h1>
+
+        <div class="controls">
+
+            <input type="text" id="search" placeholder="Search Products...">
+
+            <select id="category">
+                <option value="all">All Categories</option>
+            </select>
+
+            <select id="sort">
+                <option value="default">Sort By</option>
+                <option value="low">Price: Low → High</option>
+                <option value="high">Price: High → Low</option>
+            </select>
+            <a href="card.html">
+    <button id="cartBtn">
+        Cart 🛍 (<span id="cartCount">0</span>)
+    </button>
+             </a>
+
+        </div>
+    </nav>
+
+    <!-- Loading -->
+    <h2 id="loading">Loading...</h2>
+
+    <!-- Error -->
+    <h2 id="error"></h2>
+
+    <!-- Products -->
+    <div class="container" id="products"></div>
+
+    <script src="final.js"></script>
+</body>
+</html>
